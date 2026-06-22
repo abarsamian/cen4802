@@ -11,11 +11,11 @@ public class Main {
      * @param args command-line arguments passed to the program
      */
     public static void main(String[] args) {
-
+        int n = 10;
         int x = fibonacci(10);
 
 
-        System.out.println("The " + 10 + "th term of the fibonacci sequence is " + x );
+        System.out.println("The " + n + "th term of the fibonacci sequence is " + x + "!!!!" );
 
     }
 
