@@ -22,4 +22,9 @@ public class FibonacciTest {
     void testFibonacciFive() {
         assertEquals(5, Main.fibonacci(5));
     }
+
+    @Test
+    void testFibonacciFifteen(){
+        assertEquals(610, Main.fibonacci(15));
+    }
 }
