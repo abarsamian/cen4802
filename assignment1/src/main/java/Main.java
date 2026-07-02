@@ -11,10 +11,10 @@ public class Main {
      * @param args command-line arguments passed to the program
      */
     public static void main(String[] args) {
-        int n = 10;
-        int x = fibonacci(10);
+        int n = 15;
+        int x = fibonacci(15);
 
-
+        System.out.println("This is me testing the docker container!");
         System.out.println("The " + n + "th term of the fibonacci sequence is " + x + "!!!!" );
 
     }
