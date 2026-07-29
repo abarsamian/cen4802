@@ -18,11 +18,13 @@ public class Main {
 
         System.out.println(result);
 
-        logger.info("Application will remain running for 30 seconds for monitoring.");
+        logger.info("Application will remain running for monitoring.");
 
-        Thread.sleep(30000);
+        while(true){
+        Thread.sleep(10000);
+        }
 
-        logger.info("Application shutting down.");
+
     }
 
     public static long fibonacci(int n) {
