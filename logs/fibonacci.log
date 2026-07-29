@@ -1,0 +1,828 @@
+2026-07-11 12:59:01 INFO  Application started.
+2026-07-11 12:59:01 DEBUG Calculating Fibonacci number 1
+2026-07-11 12:59:01 INFO  Fib(1) = 1
+2026-07-11 12:59:01 DEBUG Calculating Fibonacci number 2
+2026-07-11 12:59:01 INFO  Fib(2) = 1
+2026-07-11 12:59:01 DEBUG Calculating Fibonacci number 3
+2026-07-11 12:59:01 INFO  Fib(3) = 2
+2026-07-11 12:59:01 DEBUG Calculating Fibonacci number 4
+2026-07-11 12:59:01 INFO  Fib(4) = 3
+2026-07-11 12:59:01 DEBUG Calculating Fibonacci number 5
+2026-07-11 12:59:01 INFO  Fib(5) = 5
+2026-07-11 12:59:01 DEBUG Calculating Fibonacci number 6
+2026-07-11 12:59:01 INFO  Fib(6) = 8
+2026-07-11 12:59:01 DEBUG Calculating Fibonacci number 7
+2026-07-11 12:59:01 INFO  Fib(7) = 13
+2026-07-11 12:59:01 DEBUG Calculating Fibonacci number 8
+2026-07-11 12:59:01 INFO  Fib(8) = 21
+2026-07-11 12:59:01 DEBUG Calculating Fibonacci number 9
+2026-07-11 12:59:01 INFO  Fib(9) = 34
+2026-07-11 12:59:01 DEBUG Calculating Fibonacci number 10
+2026-07-11 12:59:01 INFO  Fib(10) = 55
+2026-07-11 12:59:01 DEBUG Calculating Fibonacci number 11
+2026-07-11 12:59:01 INFO  Fib(11) = 89
+2026-07-11 12:59:01 DEBUG Calculating Fibonacci number 12
+2026-07-11 12:59:01 INFO  Fib(12) = 144
+2026-07-11 12:59:01 DEBUG Calculating Fibonacci number 13
+2026-07-11 12:59:01 INFO  Fib(13) = 233
+2026-07-11 12:59:01 DEBUG Calculating Fibonacci number 14
+2026-07-11 12:59:01 INFO  Fib(14) = 377
+2026-07-11 12:59:01 DEBUG Calculating Fibonacci number 15
+2026-07-11 12:59:01 INFO  Fib(15) = 610
+2026-07-11 12:59:01 DEBUG Calculating Fibonacci number 16
+2026-07-11 12:59:01 INFO  Fib(16) = 987
+2026-07-11 12:59:01 DEBUG Calculating Fibonacci number 17
+2026-07-11 12:59:01 INFO  Fib(17) = 1597
+2026-07-11 12:59:01 DEBUG Calculating Fibonacci number 18
+2026-07-11 12:59:01 INFO  Fib(18) = 2584
+2026-07-11 12:59:01 DEBUG Calculating Fibonacci number 19
+2026-07-11 12:59:01 INFO  Fib(19) = 4181
+2026-07-11 12:59:01 DEBUG Calculating Fibonacci number 20
+2026-07-11 12:59:01 INFO  Fib(20) = 6765
+2026-07-11 12:59:01 DEBUG Calculating Fibonacci number 21
+2026-07-11 12:59:01 INFO  Fib(21) = 10946
+2026-07-11 12:59:01 DEBUG Calculating Fibonacci number 22
+2026-07-11 12:59:01 INFO  Fib(22) = 17711
+2026-07-11 12:59:01 DEBUG Calculating Fibonacci number 23
+2026-07-11 12:59:01 INFO  Fib(23) = 28657
+2026-07-11 12:59:01 DEBUG Calculating Fibonacci number 24
+2026-07-11 12:59:01 INFO  Fib(24) = 46368
+2026-07-11 12:59:01 DEBUG Calculating Fibonacci number 25
+2026-07-11 12:59:01 INFO  Fib(25) = 75025
+2026-07-11 12:59:01 WARN  Reached milestone: 25
+2026-07-11 12:59:01 DEBUG Calculating Fibonacci number 26
+2026-07-11 12:59:01 INFO  Fib(26) = 121393
+2026-07-11 12:59:01 DEBUG Calculating Fibonacci number 27
+2026-07-11 12:59:01 INFO  Fib(27) = 196418
+2026-07-11 12:59:01 DEBUG Calculating Fibonacci number 28
+2026-07-11 12:59:01 INFO  Fib(28) = 317811
+2026-07-11 12:59:01 DEBUG Calculating Fibonacci number 29
+2026-07-11 12:59:01 INFO  Fib(29) = 514229
+2026-07-11 12:59:01 DEBUG Calculating Fibonacci number 30
+2026-07-11 12:59:01 INFO  Fib(30) = 832040
+2026-07-11 12:59:01 DEBUG Calculating Fibonacci number 31
+2026-07-11 12:59:01 INFO  Fib(31) = 1346269
+2026-07-11 12:59:01 DEBUG Calculating Fibonacci number 32
+2026-07-11 12:59:01 INFO  Fib(32) = 2178309
+2026-07-11 12:59:01 DEBUG Calculating Fibonacci number 33
+2026-07-11 12:59:01 INFO  Fib(33) = 3524578
+2026-07-11 12:59:01 DEBUG Calculating Fibonacci number 34
+2026-07-11 12:59:01 INFO  Fib(34) = 5702887
+2026-07-11 12:59:01 DEBUG Calculating Fibonacci number 35
+2026-07-11 12:59:01 INFO  Fib(35) = 9227465
+2026-07-11 12:59:01 DEBUG Calculating Fibonacci number 36
+2026-07-11 12:59:01 INFO  Fib(36) = 14930352
+2026-07-11 12:59:01 DEBUG Calculating Fibonacci number 37
+2026-07-11 12:59:01 INFO  Fib(37) = 24157817
+2026-07-11 12:59:01 DEBUG Calculating Fibonacci number 38
+2026-07-11 12:59:01 INFO  Fib(38) = 39088169
+2026-07-11 12:59:01 DEBUG Calculating Fibonacci number 39
+2026-07-11 12:59:02 INFO  Fib(39) = 63245986
+2026-07-11 12:59:02 DEBUG Calculating Fibonacci number 40
+2026-07-11 12:59:02 INFO  Fib(40) = 102334155
+2026-07-11 12:59:02 DEBUG Calculating Fibonacci number 41
+2026-07-11 12:59:03 INFO  Fib(41) = 165580141
+2026-07-11 12:59:03 DEBUG Calculating Fibonacci number 42
+2026-07-11 12:59:05 INFO  Fib(42) = 267914296
+2026-07-11 12:59:05 DEBUG Calculating Fibonacci number 43
+2026-07-11 12:59:07 INFO  Fib(43) = 433494437
+2026-07-11 12:59:07 DEBUG Calculating Fibonacci number 44
+2026-07-11 12:59:14 INFO  Fib(44) = 701408733
+2026-07-11 12:59:14 DEBUG Calculating Fibonacci number 45
+2026-07-11 12:59:25 INFO  Fib(45) = 1134903170
+2026-07-11 12:59:25 DEBUG Calculating Fibonacci number 46
+2026-07-11 12:59:39 INFO  Fib(46) = 1836311903
+2026-07-11 12:59:39 DEBUG Calculating Fibonacci number 47
+2026-07-11 13:00:02 INFO  Fib(47) = 2971215073
+2026-07-11 13:00:02 DEBUG Calculating Fibonacci number 48
+2026-07-11 13:00:38 INFO  Fib(48) = 4807526976
+2026-07-11 13:00:38 DEBUG Calculating Fibonacci number 49
+2026-07-11 13:01:37 INFO  Fib(49) = 7778742049
+2026-07-11 13:01:37 DEBUG Calculating Fibonacci number 50
+2026-07-11 13:03:13 INFO  Fib(50) = 12586269025
+2026-07-11 13:03:13 WARN  Reached milestone: 50
+2026-07-11 13:03:13 DEBUG Calculating Fibonacci number 51
+2026-07-11 13:04:17 INFO  Application started.
+2026-07-11 13:04:17 DEBUG Calculating Fibonacci number 1
+2026-07-11 13:04:17 INFO  Fib(1) = 1
+2026-07-11 13:04:17 DEBUG Calculating Fibonacci number 2
+2026-07-11 13:04:17 INFO  Fib(2) = 1
+2026-07-11 13:04:17 DEBUG Calculating Fibonacci number 3
+2026-07-11 13:04:17 INFO  Fib(3) = 2
+2026-07-11 13:04:17 DEBUG Calculating Fibonacci number 4
+2026-07-11 13:04:17 INFO  Fib(4) = 3
+2026-07-11 13:04:17 DEBUG Calculating Fibonacci number 5
+2026-07-11 13:04:17 INFO  Fib(5) = 5
+2026-07-11 13:04:17 DEBUG Calculating Fibonacci number 6
+2026-07-11 13:04:17 INFO  Fib(6) = 8
+2026-07-11 13:04:17 DEBUG Calculating Fibonacci number 7
+2026-07-11 13:04:17 INFO  Fib(7) = 13
+2026-07-11 13:04:17 DEBUG Calculating Fibonacci number 8
+2026-07-11 13:04:17 INFO  Fib(8) = 21
+2026-07-11 13:04:17 DEBUG Calculating Fibonacci number 9
+2026-07-11 13:04:17 INFO  Fib(9) = 34
+2026-07-11 13:04:17 DEBUG Calculating Fibonacci number 10
+2026-07-11 13:04:17 INFO  Fib(10) = 55
+2026-07-11 13:04:17 DEBUG Calculating Fibonacci number 11
+2026-07-11 13:04:17 INFO  Fib(11) = 89
+2026-07-11 13:04:17 DEBUG Calculating Fibonacci number 12
+2026-07-11 13:04:17 INFO  Fib(12) = 144
+2026-07-11 13:04:17 DEBUG Calculating Fibonacci number 13
+2026-07-11 13:04:17 INFO  Fib(13) = 233
+2026-07-11 13:04:17 DEBUG Calculating Fibonacci number 14
+2026-07-11 13:04:17 INFO  Fib(14) = 377
+2026-07-11 13:04:17 DEBUG Calculating Fibonacci number 15
+2026-07-11 13:04:17 INFO  Fib(15) = 610
+2026-07-11 13:04:17 DEBUG Calculating Fibonacci number 16
+2026-07-11 13:04:17 INFO  Fib(16) = 987
+2026-07-11 13:04:17 DEBUG Calculating Fibonacci number 17
+2026-07-11 13:04:17 INFO  Fib(17) = 1597
+2026-07-11 13:04:17 DEBUG Calculating Fibonacci number 18
+2026-07-11 13:04:17 INFO  Fib(18) = 2584
+2026-07-11 13:04:17 DEBUG Calculating Fibonacci number 19
+2026-07-11 13:04:17 INFO  Fib(19) = 4181
+2026-07-11 13:04:17 DEBUG Calculating Fibonacci number 20
+2026-07-11 13:04:17 INFO  Fib(20) = 6765
+2026-07-11 13:04:17 DEBUG Calculating Fibonacci number 21
+2026-07-11 13:04:17 INFO  Fib(21) = 10946
+2026-07-11 13:04:17 DEBUG Calculating Fibonacci number 22
+2026-07-11 13:04:17 INFO  Fib(22) = 17711
+2026-07-11 13:04:17 DEBUG Calculating Fibonacci number 23
+2026-07-11 13:04:17 INFO  Fib(23) = 28657
+2026-07-11 13:04:17 DEBUG Calculating Fibonacci number 24
+2026-07-11 13:04:17 INFO  Fib(24) = 46368
+2026-07-11 13:04:17 DEBUG Calculating Fibonacci number 25
+2026-07-11 13:04:17 INFO  Fib(25) = 75025
+2026-07-11 13:04:17 WARN  Reached milestone: 25
+2026-07-11 13:04:17 DEBUG Calculating Fibonacci number 26
+2026-07-11 13:04:17 INFO  Fib(26) = 121393
+2026-07-11 13:04:17 DEBUG Calculating Fibonacci number 27
+2026-07-11 13:04:17 INFO  Fib(27) = 196418
+2026-07-11 13:04:17 DEBUG Calculating Fibonacci number 28
+2026-07-11 13:04:17 INFO  Fib(28) = 317811
+2026-07-11 13:04:17 DEBUG Calculating Fibonacci number 29
+2026-07-11 13:04:17 INFO  Fib(29) = 514229
+2026-07-11 13:04:17 DEBUG Calculating Fibonacci number 30
+2026-07-11 13:04:17 INFO  Fib(30) = 832040
+2026-07-11 13:04:17 DEBUG Calculating Fibonacci number 31
+2026-07-11 13:04:17 INFO  Fib(31) = 1346269
+2026-07-11 13:04:17 DEBUG Calculating Fibonacci number 32
+2026-07-11 13:04:17 INFO  Fib(32) = 2178309
+2026-07-11 13:04:17 DEBUG Calculating Fibonacci number 33
+2026-07-11 13:04:17 INFO  Fib(33) = 3524578
+2026-07-11 13:04:17 DEBUG Calculating Fibonacci number 34
+2026-07-11 13:04:17 INFO  Fib(34) = 5702887
+2026-07-11 13:04:17 DEBUG Calculating Fibonacci number 35
+2026-07-11 13:04:17 INFO  Fib(35) = 9227465
+2026-07-11 13:04:17 DEBUG Calculating Fibonacci number 36
+2026-07-11 13:04:17 INFO  Fib(36) = 14930352
+2026-07-11 13:04:17 DEBUG Calculating Fibonacci number 37
+2026-07-11 13:04:17 INFO  Fib(37) = 24157817
+2026-07-11 13:04:17 DEBUG Calculating Fibonacci number 38
+2026-07-11 13:04:17 INFO  Fib(38) = 39088169
+2026-07-11 13:04:17 DEBUG Calculating Fibonacci number 39
+2026-07-11 13:04:18 INFO  Fib(39) = 63245986
+2026-07-11 13:04:18 DEBUG Calculating Fibonacci number 40
+2026-07-11 13:04:18 INFO  Fib(40) = 102334155
+2026-07-11 13:04:18 DEBUG Calculating Fibonacci number 41
+2026-07-11 13:04:19 INFO  Fib(41) = 165580141
+2026-07-11 13:04:19 DEBUG Calculating Fibonacci number 42
+2026-07-11 13:04:21 INFO  Fib(42) = 267914296
+2026-07-11 13:04:21 DEBUG Calculating Fibonacci number 43
+2026-07-11 13:04:24 INFO  Fib(43) = 433494437
+2026-07-11 13:04:24 DEBUG Calculating Fibonacci number 44
+2026-07-11 13:04:30 INFO  Fib(44) = 701408733
+2026-07-11 13:04:30 DEBUG Calculating Fibonacci number 45
+2026-07-11 13:04:37 INFO  Fib(45) = 1134903170
+2026-07-11 13:04:37 DEBUG Calculating Fibonacci number 46
+2026-07-11 13:04:49 INFO  Fib(46) = 1836311903
+2026-07-11 13:04:49 DEBUG Calculating Fibonacci number 47
+2026-07-11 13:05:09 INFO  Fib(47) = 2971215073
+2026-07-11 13:05:09 DEBUG Calculating Fibonacci number 48
+2026-07-11 13:05:41 INFO  Fib(48) = 4807526976
+2026-07-11 13:05:41 DEBUG Calculating Fibonacci number 49
+2026-07-11 13:06:42 INFO  Fib(49) = 7778742049
+2026-07-11 13:06:42 DEBUG Calculating Fibonacci number 50
+2026-07-11 13:08:11 INFO  Application started.
+2026-07-11 13:08:11 DEBUG Calculating Fibonacci number 1
+2026-07-11 13:08:11 INFO  Fib(1) = 1
+2026-07-11 13:08:11 DEBUG Calculating Fibonacci number 2
+2026-07-11 13:08:11 INFO  Fib(2) = 1
+2026-07-11 13:08:11 DEBUG Calculating Fibonacci number 3
+2026-07-11 13:08:11 INFO  Fib(3) = 2
+2026-07-11 13:08:11 DEBUG Calculating Fibonacci number 4
+2026-07-11 13:08:11 INFO  Fib(4) = 3
+2026-07-11 13:08:11 DEBUG Calculating Fibonacci number 5
+2026-07-11 13:08:11 INFO  Fib(5) = 5
+2026-07-11 13:08:11 DEBUG Calculating Fibonacci number 6
+2026-07-11 13:08:11 INFO  Fib(6) = 8
+2026-07-11 13:08:11 DEBUG Calculating Fibonacci number 7
+2026-07-11 13:08:11 INFO  Fib(7) = 13
+2026-07-11 13:08:11 DEBUG Calculating Fibonacci number 8
+2026-07-11 13:08:11 INFO  Fib(8) = 21
+2026-07-11 13:08:11 DEBUG Calculating Fibonacci number 9
+2026-07-11 13:08:11 INFO  Fib(9) = 34
+2026-07-11 13:08:11 DEBUG Calculating Fibonacci number 10
+2026-07-11 13:08:11 INFO  Fib(10) = 55
+2026-07-11 13:08:11 DEBUG Calculating Fibonacci number 11
+2026-07-11 13:08:11 INFO  Fib(11) = 89
+2026-07-11 13:08:11 DEBUG Calculating Fibonacci number 12
+2026-07-11 13:08:11 INFO  Fib(12) = 144
+2026-07-11 13:08:11 DEBUG Calculating Fibonacci number 13
+2026-07-11 13:08:11 INFO  Fib(13) = 233
+2026-07-11 13:08:11 DEBUG Calculating Fibonacci number 14
+2026-07-11 13:08:11 INFO  Fib(14) = 377
+2026-07-11 13:08:11 DEBUG Calculating Fibonacci number 15
+2026-07-11 13:08:11 INFO  Fib(15) = 610
+2026-07-11 13:08:11 DEBUG Calculating Fibonacci number 16
+2026-07-11 13:08:11 INFO  Fib(16) = 987
+2026-07-11 13:08:11 DEBUG Calculating Fibonacci number 17
+2026-07-11 13:08:11 INFO  Fib(17) = 1597
+2026-07-11 13:08:11 DEBUG Calculating Fibonacci number 18
+2026-07-11 13:08:11 INFO  Fib(18) = 2584
+2026-07-11 13:08:11 DEBUG Calculating Fibonacci number 19
+2026-07-11 13:08:11 INFO  Fib(19) = 4181
+2026-07-11 13:08:11 DEBUG Calculating Fibonacci number 20
+2026-07-11 13:08:11 INFO  Fib(20) = 6765
+2026-07-11 13:08:11 DEBUG Calculating Fibonacci number 21
+2026-07-11 13:08:11 INFO  Fib(21) = 10946
+2026-07-11 13:08:11 DEBUG Calculating Fibonacci number 22
+2026-07-11 13:08:11 INFO  Fib(22) = 17711
+2026-07-11 13:08:11 DEBUG Calculating Fibonacci number 23
+2026-07-11 13:08:11 INFO  Fib(23) = 28657
+2026-07-11 13:08:11 DEBUG Calculating Fibonacci number 24
+2026-07-11 13:08:11 INFO  Fib(24) = 46368
+2026-07-11 13:08:11 DEBUG Calculating Fibonacci number 25
+2026-07-11 13:08:11 INFO  Fib(25) = 75025
+2026-07-11 13:08:11 WARN  Reached milestone: 25
+2026-07-11 13:08:11 DEBUG Calculating Fibonacci number 26
+2026-07-11 13:08:11 INFO  Fib(26) = 121393
+2026-07-11 13:08:11 DEBUG Calculating Fibonacci number 27
+2026-07-11 13:08:11 INFO  Fib(27) = 196418
+2026-07-11 13:08:11 DEBUG Calculating Fibonacci number 28
+2026-07-11 13:08:11 INFO  Fib(28) = 317811
+2026-07-11 13:08:11 DEBUG Calculating Fibonacci number 29
+2026-07-11 13:08:11 INFO  Fib(29) = 514229
+2026-07-11 13:08:11 DEBUG Calculating Fibonacci number 30
+2026-07-11 13:08:11 INFO  Fib(30) = 832040
+2026-07-11 13:08:11 DEBUG Calculating Fibonacci number 31
+2026-07-11 13:08:11 INFO  Fib(31) = 1346269
+2026-07-11 13:08:11 DEBUG Calculating Fibonacci number 32
+2026-07-11 13:08:11 INFO  Fib(32) = 2178309
+2026-07-11 13:08:11 DEBUG Calculating Fibonacci number 33
+2026-07-11 13:08:11 INFO  Fib(33) = 3524578
+2026-07-11 13:08:11 DEBUG Calculating Fibonacci number 34
+2026-07-11 13:08:11 INFO  Fib(34) = 5702887
+2026-07-11 13:08:11 DEBUG Calculating Fibonacci number 35
+2026-07-11 13:08:11 INFO  Fib(35) = 9227465
+2026-07-11 13:08:11 DEBUG Calculating Fibonacci number 36
+2026-07-11 13:08:11 INFO  Fib(36) = 14930352
+2026-07-11 13:08:11 DEBUG Calculating Fibonacci number 37
+2026-07-11 13:08:12 INFO  Fib(37) = 24157817
+2026-07-11 13:08:12 DEBUG Calculating Fibonacci number 38
+2026-07-11 13:08:12 INFO  Fib(38) = 39088169
+2026-07-11 13:08:12 DEBUG Calculating Fibonacci number 39
+2026-07-11 13:08:13 INFO  Fib(39) = 63245986
+2026-07-11 13:08:13 DEBUG Calculating Fibonacci number 40
+2026-07-11 13:08:13 INFO  Fib(40) = 0
+2026-07-11 13:08:13 DEBUG Calculating Fibonacci number 41
+2026-07-11 13:08:13 INFO  Fib(41) = 1
+2026-07-11 13:08:13 DEBUG Calculating Fibonacci number 42
+2026-07-11 13:08:13 INFO  Fib(42) = 1
+2026-07-11 13:08:13 DEBUG Calculating Fibonacci number 43
+2026-07-11 13:08:13 INFO  Fib(43) = 2
+2026-07-11 13:08:13 DEBUG Calculating Fibonacci number 44
+2026-07-11 13:08:13 INFO  Fib(44) = 3
+2026-07-11 13:08:13 DEBUG Calculating Fibonacci number 45
+2026-07-11 13:08:13 INFO  Fib(45) = 5
+2026-07-11 13:08:13 DEBUG Calculating Fibonacci number 46
+2026-07-11 13:08:13 INFO  Fib(46) = 8
+2026-07-11 13:08:13 DEBUG Calculating Fibonacci number 47
+2026-07-11 13:08:13 INFO  Fib(47) = 13
+2026-07-11 13:08:13 DEBUG Calculating Fibonacci number 48
+2026-07-11 13:08:13 INFO  Fib(48) = 21
+2026-07-11 13:08:13 DEBUG Calculating Fibonacci number 49
+2026-07-11 13:08:13 INFO  Fib(49) = 34
+2026-07-11 13:08:13 DEBUG Calculating Fibonacci number 50
+2026-07-11 13:08:13 INFO  Fib(50) = 55
+2026-07-11 13:08:13 WARN  Reached milestone: 50
+2026-07-11 13:08:13 DEBUG Calculating Fibonacci number 51
+2026-07-11 13:08:13 INFO  Fib(51) = 89
+2026-07-11 13:08:13 DEBUG Calculating Fibonacci number 52
+2026-07-11 13:08:13 INFO  Fib(52) = 144
+2026-07-11 13:08:13 DEBUG Calculating Fibonacci number 53
+2026-07-11 13:08:13 INFO  Fib(53) = 233
+2026-07-11 13:08:13 DEBUG Calculating Fibonacci number 54
+2026-07-11 13:08:13 INFO  Fib(54) = 377
+2026-07-11 13:08:13 DEBUG Calculating Fibonacci number 55
+2026-07-11 13:08:13 INFO  Fib(55) = 610
+2026-07-11 13:08:13 DEBUG Calculating Fibonacci number 56
+2026-07-11 13:08:13 INFO  Fib(56) = 987
+2026-07-11 13:08:13 DEBUG Calculating Fibonacci number 57
+2026-07-11 13:08:13 INFO  Fib(57) = 1597
+2026-07-11 13:08:13 DEBUG Calculating Fibonacci number 58
+2026-07-11 13:08:13 INFO  Fib(58) = 2584
+2026-07-11 13:08:13 DEBUG Calculating Fibonacci number 59
+2026-07-11 13:08:13 INFO  Fib(59) = 4181
+2026-07-11 13:08:13 DEBUG Calculating Fibonacci number 60
+2026-07-11 13:08:13 INFO  Fib(60) = 6765
+2026-07-11 13:08:13 DEBUG Calculating Fibonacci number 61
+2026-07-11 13:08:13 INFO  Fib(61) = 10946
+2026-07-11 13:08:13 DEBUG Calculating Fibonacci number 62
+2026-07-11 13:08:13 INFO  Fib(62) = 17711
+2026-07-11 13:08:13 DEBUG Calculating Fibonacci number 63
+2026-07-11 13:08:13 INFO  Fib(63) = 28657
+2026-07-11 13:08:13 DEBUG Calculating Fibonacci number 64
+2026-07-11 13:08:13 INFO  Fib(64) = 46368
+2026-07-11 13:08:13 DEBUG Calculating Fibonacci number 65
+2026-07-11 13:08:13 INFO  Fib(65) = 75025
+2026-07-11 13:08:13 DEBUG Calculating Fibonacci number 66
+2026-07-11 13:08:13 INFO  Fib(66) = 121393
+2026-07-11 13:08:13 DEBUG Calculating Fibonacci number 67
+2026-07-11 13:08:13 INFO  Fib(67) = 196418
+2026-07-11 13:08:13 DEBUG Calculating Fibonacci number 68
+2026-07-11 13:08:13 INFO  Fib(68) = 317811
+2026-07-11 13:08:13 DEBUG Calculating Fibonacci number 69
+2026-07-11 13:08:13 INFO  Fib(69) = 514229
+2026-07-11 13:08:13 DEBUG Calculating Fibonacci number 70
+2026-07-11 13:08:13 INFO  Fib(70) = 832040
+2026-07-11 13:08:13 DEBUG Calculating Fibonacci number 71
+2026-07-11 13:08:13 INFO  Fib(71) = 1346269
+2026-07-11 13:08:13 DEBUG Calculating Fibonacci number 72
+2026-07-11 13:08:13 INFO  Fib(72) = 2178309
+2026-07-11 13:08:13 DEBUG Calculating Fibonacci number 73
+2026-07-11 13:08:13 INFO  Fib(73) = 3524578
+2026-07-11 13:08:13 DEBUG Calculating Fibonacci number 74
+2026-07-11 13:08:13 INFO  Fib(74) = 5702887
+2026-07-11 13:08:13 DEBUG Calculating Fibonacci number 75
+2026-07-11 13:08:13 INFO  Fib(75) = 9227465
+2026-07-11 13:08:13 WARN  Reached milestone: 75
+2026-07-11 13:08:13 DEBUG Calculating Fibonacci number 76
+2026-07-11 13:08:13 INFO  Fib(76) = 14930352
+2026-07-11 13:08:13 DEBUG Calculating Fibonacci number 77
+2026-07-11 13:08:13 INFO  Fib(77) = 24157817
+2026-07-11 13:08:13 DEBUG Calculating Fibonacci number 78
+2026-07-11 13:08:13 INFO  Fib(78) = 39088169
+2026-07-11 13:08:13 DEBUG Calculating Fibonacci number 79
+2026-07-11 13:08:14 INFO  Fib(79) = 63245986
+2026-07-11 13:08:14 DEBUG Calculating Fibonacci number 80
+2026-07-11 13:08:14 INFO  Fib(80) = 0
+2026-07-11 13:08:14 DEBUG Calculating Fibonacci number 81
+2026-07-11 13:08:14 INFO  Fib(81) = 1
+2026-07-11 13:08:14 DEBUG Calculating Fibonacci number 82
+2026-07-11 13:08:14 INFO  Fib(82) = 1
+2026-07-11 13:08:14 DEBUG Calculating Fibonacci number 83
+2026-07-11 13:08:14 INFO  Fib(83) = 2
+2026-07-11 13:08:14 DEBUG Calculating Fibonacci number 84
+2026-07-11 13:08:14 INFO  Fib(84) = 3
+2026-07-11 13:08:14 DEBUG Calculating Fibonacci number 85
+2026-07-11 13:08:14 INFO  Fib(85) = 5
+2026-07-11 13:08:14 DEBUG Calculating Fibonacci number 86
+2026-07-11 13:08:14 INFO  Fib(86) = 8
+2026-07-11 13:08:14 DEBUG Calculating Fibonacci number 87
+2026-07-11 13:08:14 INFO  Fib(87) = 13
+2026-07-11 13:08:14 DEBUG Calculating Fibonacci number 88
+2026-07-11 13:08:14 INFO  Fib(88) = 21
+2026-07-11 13:08:14 DEBUG Calculating Fibonacci number 89
+2026-07-11 13:08:14 INFO  Fib(89) = 34
+2026-07-11 13:08:14 DEBUG Calculating Fibonacci number 90
+2026-07-11 13:08:14 INFO  Fib(90) = 55
+2026-07-11 13:08:14 DEBUG Calculating Fibonacci number 91
+2026-07-11 13:08:14 INFO  Fib(91) = 89
+2026-07-11 13:08:14 DEBUG Calculating Fibonacci number 92
+2026-07-11 13:08:14 INFO  Fib(92) = 144
+2026-07-11 13:08:14 DEBUG Calculating Fibonacci number 93
+2026-07-11 13:08:14 INFO  Fib(93) = 233
+2026-07-11 13:08:14 DEBUG Calculating Fibonacci number 94
+2026-07-11 13:08:14 INFO  Fib(94) = 377
+2026-07-11 13:08:14 DEBUG Calculating Fibonacci number 95
+2026-07-11 13:08:14 INFO  Fib(95) = 610
+2026-07-11 13:08:14 DEBUG Calculating Fibonacci number 96
+2026-07-11 13:08:14 INFO  Fib(96) = 987
+2026-07-11 13:08:14 DEBUG Calculating Fibonacci number 97
+2026-07-11 13:08:14 INFO  Fib(97) = 1597
+2026-07-11 13:08:14 DEBUG Calculating Fibonacci number 98
+2026-07-11 13:08:14 INFO  Fib(98) = 2584
+2026-07-11 13:08:14 DEBUG Calculating Fibonacci number 99
+2026-07-11 13:08:14 INFO  Fib(99) = 4181
+2026-07-11 13:08:14 DEBUG Calculating Fibonacci number 100
+2026-07-11 13:08:14 INFO  Fib(100) = 6765
+2026-07-11 13:08:14 WARN  Reached milestone: 100
+2026-07-11 13:08:14 ERROR Example error message for demonstration purposes.
+2026-07-11 13:08:14 INFO  Application finished.
+2026-07-11 13:14:21 INFO  TESTING FILE OUTPUT
+2026-07-11 13:14:21 INFO  Application started.
+2026-07-11 13:14:21 DEBUG Calculating Fibonacci number 1
+2026-07-11 13:14:21 INFO  Fib(1) = 1
+2026-07-11 13:14:21 DEBUG Calculating Fibonacci number 2
+2026-07-11 13:14:21 INFO  Fib(2) = 1
+2026-07-11 13:14:21 DEBUG Calculating Fibonacci number 3
+2026-07-11 13:14:21 INFO  Fib(3) = 2
+2026-07-11 13:14:21 DEBUG Calculating Fibonacci number 4
+2026-07-11 13:14:21 INFO  Fib(4) = 3
+2026-07-11 13:14:21 DEBUG Calculating Fibonacci number 5
+2026-07-11 13:14:21 INFO  Fib(5) = 5
+2026-07-11 13:14:21 DEBUG Calculating Fibonacci number 6
+2026-07-11 13:14:21 INFO  Fib(6) = 8
+2026-07-11 13:14:21 DEBUG Calculating Fibonacci number 7
+2026-07-11 13:14:21 INFO  Fib(7) = 13
+2026-07-11 13:14:21 DEBUG Calculating Fibonacci number 8
+2026-07-11 13:14:21 INFO  Fib(8) = 21
+2026-07-11 13:14:21 DEBUG Calculating Fibonacci number 9
+2026-07-11 13:14:21 INFO  Fib(9) = 34
+2026-07-11 13:14:21 DEBUG Calculating Fibonacci number 10
+2026-07-11 13:14:21 INFO  Fib(10) = 55
+2026-07-11 13:14:21 DEBUG Calculating Fibonacci number 11
+2026-07-11 13:14:21 INFO  Fib(11) = 89
+2026-07-11 13:14:21 DEBUG Calculating Fibonacci number 12
+2026-07-11 13:14:21 INFO  Fib(12) = 144
+2026-07-11 13:14:21 DEBUG Calculating Fibonacci number 13
+2026-07-11 13:14:21 INFO  Fib(13) = 233
+2026-07-11 13:14:21 DEBUG Calculating Fibonacci number 14
+2026-07-11 13:14:21 INFO  Fib(14) = 377
+2026-07-11 13:14:21 DEBUG Calculating Fibonacci number 15
+2026-07-11 13:14:21 INFO  Fib(15) = 610
+2026-07-11 13:14:21 DEBUG Calculating Fibonacci number 16
+2026-07-11 13:14:21 INFO  Fib(16) = 987
+2026-07-11 13:14:21 DEBUG Calculating Fibonacci number 17
+2026-07-11 13:14:21 INFO  Fib(17) = 1597
+2026-07-11 13:14:21 DEBUG Calculating Fibonacci number 18
+2026-07-11 13:14:21 INFO  Fib(18) = 2584
+2026-07-11 13:14:21 DEBUG Calculating Fibonacci number 19
+2026-07-11 13:14:21 INFO  Fib(19) = 4181
+2026-07-11 13:14:21 DEBUG Calculating Fibonacci number 20
+2026-07-11 13:14:21 INFO  Fib(20) = 6765
+2026-07-11 13:14:21 DEBUG Calculating Fibonacci number 21
+2026-07-11 13:14:21 INFO  Fib(21) = 10946
+2026-07-11 13:14:21 DEBUG Calculating Fibonacci number 22
+2026-07-11 13:14:21 INFO  Fib(22) = 17711
+2026-07-11 13:14:21 DEBUG Calculating Fibonacci number 23
+2026-07-11 13:14:21 INFO  Fib(23) = 28657
+2026-07-11 13:14:21 DEBUG Calculating Fibonacci number 24
+2026-07-11 13:14:21 INFO  Fib(24) = 46368
+2026-07-11 13:14:21 DEBUG Calculating Fibonacci number 25
+2026-07-11 13:14:21 INFO  Fib(25) = 75025
+2026-07-11 13:14:21 WARN  Reached milestone: 25
+2026-07-11 13:14:21 DEBUG Calculating Fibonacci number 26
+2026-07-11 13:14:21 INFO  Fib(26) = 121393
+2026-07-11 13:14:21 DEBUG Calculating Fibonacci number 27
+2026-07-11 13:14:21 INFO  Fib(27) = 196418
+2026-07-11 13:14:21 DEBUG Calculating Fibonacci number 28
+2026-07-11 13:14:21 INFO  Fib(28) = 317811
+2026-07-11 13:14:21 DEBUG Calculating Fibonacci number 29
+2026-07-11 13:14:21 INFO  Fib(29) = 514229
+2026-07-11 13:14:21 DEBUG Calculating Fibonacci number 30
+2026-07-11 13:14:21 INFO  Fib(30) = 832040
+2026-07-11 13:14:21 DEBUG Calculating Fibonacci number 31
+2026-07-11 13:14:21 INFO  Fib(31) = 1346269
+2026-07-11 13:14:21 DEBUG Calculating Fibonacci number 32
+2026-07-11 13:14:21 INFO  Fib(32) = 2178309
+2026-07-11 13:14:21 DEBUG Calculating Fibonacci number 33
+2026-07-11 13:14:21 INFO  Fib(33) = 3524578
+2026-07-11 13:14:21 DEBUG Calculating Fibonacci number 34
+2026-07-11 13:14:21 INFO  Fib(34) = 5702887
+2026-07-11 13:14:21 DEBUG Calculating Fibonacci number 35
+2026-07-11 13:14:21 INFO  Fib(35) = 9227465
+2026-07-11 13:14:21 DEBUG Calculating Fibonacci number 36
+2026-07-11 13:14:21 INFO  Fib(36) = 14930352
+2026-07-11 13:14:21 DEBUG Calculating Fibonacci number 37
+2026-07-11 13:14:21 INFO  Fib(37) = 24157817
+2026-07-11 13:14:21 DEBUG Calculating Fibonacci number 38
+2026-07-11 13:14:21 INFO  Fib(38) = 39088169
+2026-07-11 13:14:21 DEBUG Calculating Fibonacci number 39
+2026-07-11 13:14:22 INFO  Fib(39) = 63245986
+2026-07-11 13:14:22 DEBUG Calculating Fibonacci number 40
+2026-07-11 13:14:22 INFO  Fib(40) = 0
+2026-07-11 13:14:22 DEBUG Calculating Fibonacci number 41
+2026-07-11 13:14:22 INFO  Fib(41) = 1
+2026-07-11 13:14:22 DEBUG Calculating Fibonacci number 42
+2026-07-11 13:14:22 INFO  Fib(42) = 1
+2026-07-11 13:14:22 DEBUG Calculating Fibonacci number 43
+2026-07-11 13:14:22 INFO  Fib(43) = 2
+2026-07-11 13:14:22 DEBUG Calculating Fibonacci number 44
+2026-07-11 13:14:22 INFO  Fib(44) = 3
+2026-07-11 13:14:22 DEBUG Calculating Fibonacci number 45
+2026-07-11 13:14:22 INFO  Fib(45) = 5
+2026-07-11 13:14:22 DEBUG Calculating Fibonacci number 46
+2026-07-11 13:14:22 INFO  Fib(46) = 8
+2026-07-11 13:14:22 DEBUG Calculating Fibonacci number 47
+2026-07-11 13:14:22 INFO  Fib(47) = 13
+2026-07-11 13:14:22 DEBUG Calculating Fibonacci number 48
+2026-07-11 13:14:22 INFO  Fib(48) = 21
+2026-07-11 13:14:22 DEBUG Calculating Fibonacci number 49
+2026-07-11 13:14:22 INFO  Fib(49) = 34
+2026-07-11 13:14:22 DEBUG Calculating Fibonacci number 50
+2026-07-11 13:14:22 INFO  Fib(50) = 55
+2026-07-11 13:14:22 WARN  Reached milestone: 50
+2026-07-11 13:14:22 DEBUG Calculating Fibonacci number 51
+2026-07-11 13:14:22 INFO  Fib(51) = 89
+2026-07-11 13:14:22 DEBUG Calculating Fibonacci number 52
+2026-07-11 13:14:22 INFO  Fib(52) = 144
+2026-07-11 13:14:22 DEBUG Calculating Fibonacci number 53
+2026-07-11 13:14:22 INFO  Fib(53) = 233
+2026-07-11 13:14:22 DEBUG Calculating Fibonacci number 54
+2026-07-11 13:14:22 INFO  Fib(54) = 377
+2026-07-11 13:14:22 DEBUG Calculating Fibonacci number 55
+2026-07-11 13:14:22 INFO  Fib(55) = 610
+2026-07-11 13:14:22 DEBUG Calculating Fibonacci number 56
+2026-07-11 13:14:22 INFO  Fib(56) = 987
+2026-07-11 13:14:22 DEBUG Calculating Fibonacci number 57
+2026-07-11 13:14:22 INFO  Fib(57) = 1597
+2026-07-11 13:14:22 DEBUG Calculating Fibonacci number 58
+2026-07-11 13:14:22 INFO  Fib(58) = 2584
+2026-07-11 13:14:22 DEBUG Calculating Fibonacci number 59
+2026-07-11 13:14:22 INFO  Fib(59) = 4181
+2026-07-11 13:14:22 DEBUG Calculating Fibonacci number 60
+2026-07-11 13:14:22 INFO  Fib(60) = 6765
+2026-07-11 13:14:22 DEBUG Calculating Fibonacci number 61
+2026-07-11 13:14:22 INFO  Fib(61) = 10946
+2026-07-11 13:14:22 DEBUG Calculating Fibonacci number 62
+2026-07-11 13:14:22 INFO  Fib(62) = 17711
+2026-07-11 13:14:22 DEBUG Calculating Fibonacci number 63
+2026-07-11 13:14:22 INFO  Fib(63) = 28657
+2026-07-11 13:14:22 DEBUG Calculating Fibonacci number 64
+2026-07-11 13:14:22 INFO  Fib(64) = 46368
+2026-07-11 13:14:22 DEBUG Calculating Fibonacci number 65
+2026-07-11 13:14:22 INFO  Fib(65) = 75025
+2026-07-11 13:14:22 DEBUG Calculating Fibonacci number 66
+2026-07-11 13:14:22 INFO  Fib(66) = 121393
+2026-07-11 13:14:22 DEBUG Calculating Fibonacci number 67
+2026-07-11 13:14:22 INFO  Fib(67) = 196418
+2026-07-11 13:14:22 DEBUG Calculating Fibonacci number 68
+2026-07-11 13:14:22 INFO  Fib(68) = 317811
+2026-07-11 13:14:22 DEBUG Calculating Fibonacci number 69
+2026-07-11 13:14:22 INFO  Fib(69) = 514229
+2026-07-11 13:14:22 DEBUG Calculating Fibonacci number 70
+2026-07-11 13:14:22 INFO  Fib(70) = 832040
+2026-07-11 13:14:22 DEBUG Calculating Fibonacci number 71
+2026-07-11 13:14:22 INFO  Fib(71) = 1346269
+2026-07-11 13:14:22 DEBUG Calculating Fibonacci number 72
+2026-07-11 13:14:22 INFO  Fib(72) = 2178309
+2026-07-11 13:14:22 DEBUG Calculating Fibonacci number 73
+2026-07-11 13:14:22 INFO  Fib(73) = 3524578
+2026-07-11 13:14:22 DEBUG Calculating Fibonacci number 74
+2026-07-11 13:14:22 INFO  Fib(74) = 5702887
+2026-07-11 13:14:22 DEBUG Calculating Fibonacci number 75
+2026-07-11 13:14:22 INFO  Fib(75) = 9227465
+2026-07-11 13:14:22 WARN  Reached milestone: 75
+2026-07-11 13:14:22 DEBUG Calculating Fibonacci number 76
+2026-07-11 13:14:22 INFO  Fib(76) = 14930352
+2026-07-11 13:14:22 DEBUG Calculating Fibonacci number 77
+2026-07-11 13:14:22 INFO  Fib(77) = 24157817
+2026-07-11 13:14:22 DEBUG Calculating Fibonacci number 78
+2026-07-11 13:14:22 INFO  Fib(78) = 39088169
+2026-07-11 13:14:22 DEBUG Calculating Fibonacci number 79
+2026-07-11 13:14:23 INFO  Fib(79) = 63245986
+2026-07-11 13:14:23 DEBUG Calculating Fibonacci number 80
+2026-07-11 13:14:23 INFO  Fib(80) = 0
+2026-07-11 13:14:23 DEBUG Calculating Fibonacci number 81
+2026-07-11 13:14:23 INFO  Fib(81) = 1
+2026-07-11 13:14:23 DEBUG Calculating Fibonacci number 82
+2026-07-11 13:14:23 INFO  Fib(82) = 1
+2026-07-11 13:14:23 DEBUG Calculating Fibonacci number 83
+2026-07-11 13:14:23 INFO  Fib(83) = 2
+2026-07-11 13:14:23 DEBUG Calculating Fibonacci number 84
+2026-07-11 13:14:23 INFO  Fib(84) = 3
+2026-07-11 13:14:23 DEBUG Calculating Fibonacci number 85
+2026-07-11 13:14:23 INFO  Fib(85) = 5
+2026-07-11 13:14:23 DEBUG Calculating Fibonacci number 86
+2026-07-11 13:14:23 INFO  Fib(86) = 8
+2026-07-11 13:14:23 DEBUG Calculating Fibonacci number 87
+2026-07-11 13:14:23 INFO  Fib(87) = 13
+2026-07-11 13:14:23 DEBUG Calculating Fibonacci number 88
+2026-07-11 13:14:23 INFO  Fib(88) = 21
+2026-07-11 13:14:23 DEBUG Calculating Fibonacci number 89
+2026-07-11 13:14:23 INFO  Fib(89) = 34
+2026-07-11 13:14:23 DEBUG Calculating Fibonacci number 90
+2026-07-11 13:14:23 INFO  Fib(90) = 55
+2026-07-11 13:14:23 DEBUG Calculating Fibonacci number 91
+2026-07-11 13:14:23 INFO  Fib(91) = 89
+2026-07-11 13:14:23 DEBUG Calculating Fibonacci number 92
+2026-07-11 13:14:23 INFO  Fib(92) = 144
+2026-07-11 13:14:23 DEBUG Calculating Fibonacci number 93
+2026-07-11 13:14:23 INFO  Fib(93) = 233
+2026-07-11 13:14:23 DEBUG Calculating Fibonacci number 94
+2026-07-11 13:14:23 INFO  Fib(94) = 377
+2026-07-11 13:14:23 DEBUG Calculating Fibonacci number 95
+2026-07-11 13:14:23 INFO  Fib(95) = 610
+2026-07-11 13:14:23 DEBUG Calculating Fibonacci number 96
+2026-07-11 13:14:23 INFO  Fib(96) = 987
+2026-07-11 13:14:23 DEBUG Calculating Fibonacci number 97
+2026-07-11 13:14:23 INFO  Fib(97) = 1597
+2026-07-11 13:14:23 DEBUG Calculating Fibonacci number 98
+2026-07-11 13:14:23 INFO  Fib(98) = 2584
+2026-07-11 13:14:23 DEBUG Calculating Fibonacci number 99
+2026-07-11 13:14:23 INFO  Fib(99) = 4181
+2026-07-11 13:14:23 DEBUG Calculating Fibonacci number 100
+2026-07-11 13:14:23 INFO  Fib(100) = 6765
+2026-07-11 13:14:23 WARN  Reached milestone: 100
+2026-07-11 13:14:23 ERROR Example error message for demonstration purposes.
+2026-07-11 13:14:23 INFO  Application finished.
+2026-07-11 13:17:51 INFO  TESTING FILE OUTPUT
+2026-07-11 13:17:51 INFO  Application started.
+2026-07-11 13:17:51 DEBUG Calculating Fibonacci number 1
+2026-07-11 13:17:51 INFO  Fib(1) = 1
+2026-07-11 13:17:51 DEBUG Calculating Fibonacci number 2
+2026-07-11 13:17:51 INFO  Fib(2) = 1
+2026-07-11 13:17:51 DEBUG Calculating Fibonacci number 3
+2026-07-11 13:17:51 INFO  Fib(3) = 2
+2026-07-11 13:17:51 DEBUG Calculating Fibonacci number 4
+2026-07-11 13:17:51 INFO  Fib(4) = 3
+2026-07-11 13:17:51 DEBUG Calculating Fibonacci number 5
+2026-07-11 13:17:51 INFO  Fib(5) = 5
+2026-07-11 13:17:51 DEBUG Calculating Fibonacci number 6
+2026-07-11 13:17:51 INFO  Fib(6) = 8
+2026-07-11 13:17:51 DEBUG Calculating Fibonacci number 7
+2026-07-11 13:17:51 INFO  Fib(7) = 13
+2026-07-11 13:17:51 DEBUG Calculating Fibonacci number 8
+2026-07-11 13:17:51 INFO  Fib(8) = 21
+2026-07-11 13:17:51 DEBUG Calculating Fibonacci number 9
+2026-07-11 13:17:51 INFO  Fib(9) = 34
+2026-07-11 13:17:51 DEBUG Calculating Fibonacci number 10
+2026-07-11 13:17:51 INFO  Fib(10) = 55
+2026-07-11 13:17:51 DEBUG Calculating Fibonacci number 11
+2026-07-11 13:17:51 INFO  Fib(11) = 89
+2026-07-11 13:17:51 DEBUG Calculating Fibonacci number 12
+2026-07-11 13:17:51 INFO  Fib(12) = 144
+2026-07-11 13:17:51 DEBUG Calculating Fibonacci number 13
+2026-07-11 13:17:51 INFO  Fib(13) = 233
+2026-07-11 13:17:51 DEBUG Calculating Fibonacci number 14
+2026-07-11 13:17:51 INFO  Fib(14) = 377
+2026-07-11 13:17:51 DEBUG Calculating Fibonacci number 15
+2026-07-11 13:17:51 INFO  Fib(15) = 610
+2026-07-11 13:17:51 DEBUG Calculating Fibonacci number 16
+2026-07-11 13:17:51 INFO  Fib(16) = 987
+2026-07-11 13:17:51 DEBUG Calculating Fibonacci number 17
+2026-07-11 13:17:51 INFO  Fib(17) = 1597
+2026-07-11 13:17:51 DEBUG Calculating Fibonacci number 18
+2026-07-11 13:17:51 INFO  Fib(18) = 2584
+2026-07-11 13:17:51 DEBUG Calculating Fibonacci number 19
+2026-07-11 13:17:51 INFO  Fib(19) = 4181
+2026-07-11 13:17:51 DEBUG Calculating Fibonacci number 20
+2026-07-11 13:17:51 INFO  Fib(20) = 6765
+2026-07-11 13:17:51 DEBUG Calculating Fibonacci number 21
+2026-07-11 13:17:51 INFO  Fib(21) = 10946
+2026-07-11 13:17:51 DEBUG Calculating Fibonacci number 22
+2026-07-11 13:17:51 INFO  Fib(22) = 17711
+2026-07-11 13:17:51 DEBUG Calculating Fibonacci number 23
+2026-07-11 13:17:51 INFO  Fib(23) = 28657
+2026-07-11 13:17:51 DEBUG Calculating Fibonacci number 24
+2026-07-11 13:17:51 INFO  Fib(24) = 46368
+2026-07-11 13:17:51 DEBUG Calculating Fibonacci number 25
+2026-07-11 13:17:51 INFO  Fib(25) = 75025
+2026-07-11 13:17:51 WARN  Reached milestone: 25
+2026-07-11 13:17:51 DEBUG Calculating Fibonacci number 26
+2026-07-11 13:17:51 INFO  Fib(26) = 121393
+2026-07-11 13:17:51 DEBUG Calculating Fibonacci number 27
+2026-07-11 13:17:51 INFO  Fib(27) = 196418
+2026-07-11 13:17:51 DEBUG Calculating Fibonacci number 28
+2026-07-11 13:17:51 INFO  Fib(28) = 317811
+2026-07-11 13:17:51 DEBUG Calculating Fibonacci number 29
+2026-07-11 13:17:51 INFO  Fib(29) = 514229
+2026-07-11 13:17:51 DEBUG Calculating Fibonacci number 30
+2026-07-11 13:17:51 INFO  Fib(30) = 832040
+2026-07-11 13:17:51 DEBUG Calculating Fibonacci number 31
+2026-07-11 13:17:51 INFO  Fib(31) = 1346269
+2026-07-11 13:17:51 DEBUG Calculating Fibonacci number 32
+2026-07-11 13:17:51 INFO  Fib(32) = 2178309
+2026-07-11 13:17:51 DEBUG Calculating Fibonacci number 33
+2026-07-11 13:17:51 INFO  Fib(33) = 3524578
+2026-07-11 13:17:51 DEBUG Calculating Fibonacci number 34
+2026-07-11 13:17:51 INFO  Fib(34) = 5702887
+2026-07-11 13:17:51 DEBUG Calculating Fibonacci number 35
+2026-07-11 13:17:51 INFO  Fib(35) = 9227465
+2026-07-11 13:17:51 DEBUG Calculating Fibonacci number 36
+2026-07-11 13:17:51 INFO  Fib(36) = 14930352
+2026-07-11 13:17:51 DEBUG Calculating Fibonacci number 37
+2026-07-11 13:17:51 INFO  Fib(37) = 24157817
+2026-07-11 13:17:51 DEBUG Calculating Fibonacci number 38
+2026-07-11 13:17:51 INFO  Fib(38) = 39088169
+2026-07-11 13:17:51 DEBUG Calculating Fibonacci number 39
+2026-07-11 13:17:52 INFO  Fib(39) = 63245986
+2026-07-11 13:17:52 DEBUG Calculating Fibonacci number 40
+2026-07-11 13:17:52 INFO  Fib(40) = 0
+2026-07-11 13:17:52 DEBUG Calculating Fibonacci number 41
+2026-07-11 13:17:52 INFO  Fib(41) = 1
+2026-07-11 13:17:52 DEBUG Calculating Fibonacci number 42
+2026-07-11 13:17:52 INFO  Fib(42) = 1
+2026-07-11 13:17:52 DEBUG Calculating Fibonacci number 43
+2026-07-11 13:17:52 INFO  Fib(43) = 2
+2026-07-11 13:17:52 DEBUG Calculating Fibonacci number 44
+2026-07-11 13:17:52 INFO  Fib(44) = 3
+2026-07-11 13:17:52 DEBUG Calculating Fibonacci number 45
+2026-07-11 13:17:52 INFO  Fib(45) = 5
+2026-07-11 13:17:52 DEBUG Calculating Fibonacci number 46
+2026-07-11 13:17:52 INFO  Fib(46) = 8
+2026-07-11 13:17:52 DEBUG Calculating Fibonacci number 47
+2026-07-11 13:17:52 INFO  Fib(47) = 13
+2026-07-11 13:17:52 DEBUG Calculating Fibonacci number 48
+2026-07-11 13:17:52 INFO  Fib(48) = 21
+2026-07-11 13:17:52 DEBUG Calculating Fibonacci number 49
+2026-07-11 13:17:52 INFO  Fib(49) = 34
+2026-07-11 13:17:52 DEBUG Calculating Fibonacci number 50
+2026-07-11 13:17:52 INFO  Fib(50) = 55
+2026-07-11 13:17:52 WARN  Reached milestone: 50
+2026-07-11 13:17:52 DEBUG Calculating Fibonacci number 51
+2026-07-11 13:17:52 INFO  Fib(51) = 89
+2026-07-11 13:17:52 DEBUG Calculating Fibonacci number 52
+2026-07-11 13:17:52 INFO  Fib(52) = 144
+2026-07-11 13:17:52 DEBUG Calculating Fibonacci number 53
+2026-07-11 13:17:52 INFO  Fib(53) = 233
+2026-07-11 13:17:52 DEBUG Calculating Fibonacci number 54
+2026-07-11 13:17:52 INFO  Fib(54) = 377
+2026-07-11 13:17:52 DEBUG Calculating Fibonacci number 55
+2026-07-11 13:17:52 INFO  Fib(55) = 610
+2026-07-11 13:17:52 DEBUG Calculating Fibonacci number 56
+2026-07-11 13:17:52 INFO  Fib(56) = 987
+2026-07-11 13:17:52 DEBUG Calculating Fibonacci number 57
+2026-07-11 13:17:52 INFO  Fib(57) = 1597
+2026-07-11 13:17:52 DEBUG Calculating Fibonacci number 58
+2026-07-11 13:17:52 INFO  Fib(58) = 2584
+2026-07-11 13:17:52 DEBUG Calculating Fibonacci number 59
+2026-07-11 13:17:52 INFO  Fib(59) = 4181
+2026-07-11 13:17:52 DEBUG Calculating Fibonacci number 60
+2026-07-11 13:17:52 INFO  Fib(60) = 6765
+2026-07-11 13:17:52 DEBUG Calculating Fibonacci number 61
+2026-07-11 13:17:52 INFO  Fib(61) = 10946
+2026-07-11 13:17:52 DEBUG Calculating Fibonacci number 62
+2026-07-11 13:17:52 INFO  Fib(62) = 17711
+2026-07-11 13:17:52 DEBUG Calculating Fibonacci number 63
+2026-07-11 13:17:52 INFO  Fib(63) = 28657
+2026-07-11 13:17:52 DEBUG Calculating Fibonacci number 64
+2026-07-11 13:17:52 INFO  Fib(64) = 46368
+2026-07-11 13:17:52 DEBUG Calculating Fibonacci number 65
+2026-07-11 13:17:52 INFO  Fib(65) = 75025
+2026-07-11 13:17:52 DEBUG Calculating Fibonacci number 66
+2026-07-11 13:17:52 INFO  Fib(66) = 121393
+2026-07-11 13:17:52 DEBUG Calculating Fibonacci number 67
+2026-07-11 13:17:52 INFO  Fib(67) = 196418
+2026-07-11 13:17:52 DEBUG Calculating Fibonacci number 68
+2026-07-11 13:17:52 INFO  Fib(68) = 317811
+2026-07-11 13:17:52 DEBUG Calculating Fibonacci number 69
+2026-07-11 13:17:52 INFO  Fib(69) = 514229
+2026-07-11 13:17:52 DEBUG Calculating Fibonacci number 70
+2026-07-11 13:17:52 INFO  Fib(70) = 832040
+2026-07-11 13:17:52 DEBUG Calculating Fibonacci number 71
+2026-07-11 13:17:52 INFO  Fib(71) = 1346269
+2026-07-11 13:17:52 DEBUG Calculating Fibonacci number 72
+2026-07-11 13:17:52 INFO  Fib(72) = 2178309
+2026-07-11 13:17:52 DEBUG Calculating Fibonacci number 73
+2026-07-11 13:17:52 INFO  Fib(73) = 3524578
+2026-07-11 13:17:52 DEBUG Calculating Fibonacci number 74
+2026-07-11 13:17:52 INFO  Fib(74) = 5702887
+2026-07-11 13:17:52 DEBUG Calculating Fibonacci number 75
+2026-07-11 13:17:52 INFO  Fib(75) = 9227465
+2026-07-11 13:17:52 WARN  Reached milestone: 75
+2026-07-11 13:17:52 DEBUG Calculating Fibonacci number 76
+2026-07-11 13:17:52 INFO  Fib(76) = 14930352
+2026-07-11 13:17:52 DEBUG Calculating Fibonacci number 77
+2026-07-11 13:17:52 INFO  Fib(77) = 24157817
+2026-07-11 13:17:52 DEBUG Calculating Fibonacci number 78
+2026-07-11 13:17:52 INFO  Fib(78) = 39088169
+2026-07-11 13:17:52 DEBUG Calculating Fibonacci number 79
+2026-07-11 13:17:53 INFO  Fib(79) = 63245986
+2026-07-11 13:17:53 DEBUG Calculating Fibonacci number 80
+2026-07-11 13:17:53 INFO  Fib(80) = 0
+2026-07-11 13:17:53 DEBUG Calculating Fibonacci number 81
+2026-07-11 13:17:53 INFO  Fib(81) = 1
+2026-07-11 13:17:53 DEBUG Calculating Fibonacci number 82
+2026-07-11 13:17:53 INFO  Fib(82) = 1
+2026-07-11 13:17:53 DEBUG Calculating Fibonacci number 83
+2026-07-11 13:17:53 INFO  Fib(83) = 2
+2026-07-11 13:17:53 DEBUG Calculating Fibonacci number 84
+2026-07-11 13:17:53 INFO  Fib(84) = 3
+2026-07-11 13:17:53 DEBUG Calculating Fibonacci number 85
+2026-07-11 13:17:53 INFO  Fib(85) = 5
+2026-07-11 13:17:53 DEBUG Calculating Fibonacci number 86
+2026-07-11 13:17:53 INFO  Fib(86) = 8
+2026-07-11 13:17:53 DEBUG Calculating Fibonacci number 87
+2026-07-11 13:17:53 INFO  Fib(87) = 13
+2026-07-11 13:17:53 DEBUG Calculating Fibonacci number 88
+2026-07-11 13:17:53 INFO  Fib(88) = 21
+2026-07-11 13:17:53 DEBUG Calculating Fibonacci number 89
+2026-07-11 13:17:53 INFO  Fib(89) = 34
+2026-07-11 13:17:53 DEBUG Calculating Fibonacci number 90
+2026-07-11 13:17:53 INFO  Fib(90) = 55
+2026-07-11 13:17:53 DEBUG Calculating Fibonacci number 91
+2026-07-11 13:17:53 INFO  Fib(91) = 89
+2026-07-11 13:17:53 DEBUG Calculating Fibonacci number 92
+2026-07-11 13:17:53 INFO  Fib(92) = 144
+2026-07-11 13:17:53 DEBUG Calculating Fibonacci number 93
+2026-07-11 13:17:53 INFO  Fib(93) = 233
+2026-07-11 13:17:53 DEBUG Calculating Fibonacci number 94
+2026-07-11 13:17:53 INFO  Fib(94) = 377
+2026-07-11 13:17:53 DEBUG Calculating Fibonacci number 95
+2026-07-11 13:17:53 INFO  Fib(95) = 610
+2026-07-11 13:17:53 DEBUG Calculating Fibonacci number 96
+2026-07-11 13:17:53 INFO  Fib(96) = 987
+2026-07-11 13:17:53 DEBUG Calculating Fibonacci number 97
+2026-07-11 13:17:53 INFO  Fib(97) = 1597
+2026-07-11 13:17:53 DEBUG Calculating Fibonacci number 98
+2026-07-11 13:17:53 INFO  Fib(98) = 2584
+2026-07-11 13:17:53 DEBUG Calculating Fibonacci number 99
+2026-07-11 13:17:53 INFO  Fib(99) = 4181
+2026-07-11 13:17:53 DEBUG Calculating Fibonacci number 100
+2026-07-11 13:17:53 INFO  Fib(100) = 6765
+2026-07-11 13:17:53 WARN  Reached milestone: 100
+2026-07-11 13:17:53 ERROR Example error message for demonstration purposes.
+2026-07-11 13:17:53 INFO  Application finished.
