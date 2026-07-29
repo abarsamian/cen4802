@@ -19,5 +19,5 @@ spec:
     spec:
       containers:
         - name: fibonacci-container
-          image: fib2
+          image: fib:latest
           imagePullPolicy: Never
